@@ -1,0 +1,401 @@
+pedido_id;data;produto;categoria;cliente_id;cidade;canal;quantidade;preco_unitario;status;receita;ano_mes
+PED-0015;2025-01-02;Monitor 24 Full HD;Eletrônicos;CLI-034;Belo Horizonte;site;4;907,72;cancelado;3630,88;2025-01
+PED-0310;2025-01-04;Suporte Articulado;Utilidades;CLI-043;Salvador;marketplace;3;171,82;cancelado;515,46;2025-01
+PED-0003;2025-01-04;Mouse Óptico;Acessórios;CLI-021;Salvador;marketplace;3;116,41;concluido;349,23;2025-01
+PED-0159;2025-01-04;Luminária LED;Casa Inteligente;CLI-028;Belo Horizonte;marketplace;1;171,8;concluido;171,8;2025-01
+PED-0256;2025-01-06;Monitor 24 Full HD;Eletrônicos;CLI-047;Curitiba;site;5;940,95;concluido;4704,75;2025-01
+PED-0028;2025-01-08;Notebook Ultra 15;Eletrônicos;CLI-031;Belo Horizonte;loja física;5;3072,17;cancelado;15360,85;2025-01
+PED-0114;2025-01-08;Suporte Articulado;Utilidades;CLI-053;Belo Horizonte;site;4;171,48;concluido;685,92;2025-01
+PED-0362;2025-01-09;Teclado Slim;Acessórios;CLI-002;Porto Alegre;aplicativo;1;230,02;concluido;230,02;2025-01
+PED-0297;2025-01-09;Teclado Slim;Acessórios;CLI-076;Belo Horizonte;loja física;3;238,78;cancelado;716,34;2025-01
+PED-0021;2025-01-11;Mouse Óptico;Acessórios;CLI-030;Curitiba;site;3;109,96;concluido;329,88;2025-01
+PED-0227;2025-01-12;Suporte Articulado;Utilidades;CLI-051;Brasília;aplicativo;4;207,61;concluido;830,44;2025-01
+PED-0131;2025-01-13;Fone Sem Fio Pro;Eletrônicos;CLI-072;Recife;aplicativo;4;342,52;concluido;1370,08;2025-01
+PED-0066;2025-01-14;Teclado Slim;Acessórios;CLI-076;São Paulo;site;5;241,52;cancelado;1207,6;2025-01
+PED-0186;2025-01-14;Mouse Óptico;Acessórios;CLI-051;Recife;aplicativo;3;126,98;concluido;380,94;2025-01
+PED-0065;2025-01-15;Mouse Óptico;Acessórios;CLI-052;Belo Horizonte;loja física;4;111,35;concluido;445,4;2025-01
+PED-0205;2025-01-16;Luminária LED;Casa Inteligente;CLI-078;Brasília;site;2;148,53;concluido;297,06;2025-01
+PED-0135;2025-01-17;Suporte Articulado;Utilidades;CLI-028;Brasília;loja física;3;195,4;concluido;586,2;2025-01
+PED-0197;2025-01-19;Fone Sem Fio Pro;Eletrônicos;CLI-006;Curitiba;site;4;345,82;concluido;1383,28;2025-01
+PED-0170;2025-01-20;Fone Sem Fio Pro;Eletrônicos;CLI-037;Rio de Janeiro;site;4;313,32;concluido;1253,28;2025-01
+PED-0250;2025-01-20;Suporte Articulado;Utilidades;CLI-073;Rio de Janeiro;marketplace;3;175,5;concluido;526,5;2025-01
+PED-0171;2025-01-22;Luminária LED;Casa Inteligente;CLI-074;Curitiba;marketplace;5;152,25;concluido;761,25;2025-01
+PED-0112;2025-01-23;Luminária LED;Casa Inteligente;CLI-061;Salvador;loja física;4;143,66;concluido;574,64;2025-01
+PED-0318;2025-01-23;Cadeira Confort;Móveis;CLI-083;Salvador;marketplace;5;1082,82;concluido;5414,1;2025-01
+PED-0323;2025-01-23;Suporte Articulado;Utilidades;CLI-015;São Paulo;marketplace;3;181,64;cancelado;544,92;2025-01
+PED-0006;2025-01-24;Cadeira Confort;Móveis;CLI-038;Rio de Janeiro;aplicativo;1;1200,99;concluido;1200,99;2025-01
+PED-0190;2025-01-25;Monitor 24 Full HD;Eletrônicos;CLI-082;Brasília;site;1;863,37;concluido;863,37;2025-01
+PED-0156;2025-01-26;Teclado Slim;Acessórios;CLI-035;Brasília;loja física;5;198,11;concluido;990,55;2025-01
+PED-0228;2025-01-26;Mouse Óptico;Acessórios;CLI-077;Brasília;marketplace;1;120,27;concluido;120,27;2025-01
+PED-0150;2025-01-27;Fone Sem Fio Pro;Eletrônicos;CLI-077;Porto Alegre;marketplace;4;321,37;cancelado;1285,48;2025-01
+PED-0069;2025-01-27;Suporte Articulado;Utilidades;CLI-045;Curitiba;site;5;167,76;cancelado;838,8;2025-01
+PED-0278;2025-01-27;Fone Sem Fio Pro;Eletrônicos;CLI-078;São Paulo;site;2;331,37;concluido;662,74;2025-01
+PED-0333;2025-01-28;Cadeira Confort;Móveis;CLI-002;Brasília;aplicativo;5;1277,07;cancelado;6385,35;2025-01
+PED-0366;2025-01-30;Luminária LED;Casa Inteligente;CLI-056;Rio de Janeiro;loja física;2;162,27;concluido;324,54;2025-01
+PED-0029;2025-01-31;Suporte Articulado;Utilidades;CLI-001;Salvador;marketplace;4;189,17;concluido;756,68;2025-01
+PED-0143;2025-02-01;Suporte Articulado;Utilidades;CLI-052;Salvador;site;1;196,68;cancelado;196,68;2025-02
+PED-0395;2025-02-01;Luminária LED;Casa Inteligente;CLI-050;Belo Horizonte;loja física;4;167,99;concluido;671,96;2025-02
+PED-0355;2025-02-05;Teclado Slim;Acessórios;CLI-002;Belo Horizonte;loja física;2;223,64;concluido;447,28;2025-02
+PED-0161;2025-02-06;Mouse Óptico;Acessórios;CLI-006;Salvador;site;3;117,88;concluido;353,64;2025-02
+PED-0210;2025-02-07;Suporte Articulado;Utilidades;CLI-057;Rio de Janeiro;marketplace;2;176,14;concluido;352,28;2025-02
+PED-0144;2025-02-07;Suporte Articulado;Utilidades;CLI-042;Belo Horizonte;site;4;199,88;cancelado;799,52;2025-02
+PED-0384;2025-02-08;Cadeira Confort;Móveis;CLI-018;Rio de Janeiro;aplicativo;2;1165,17;cancelado;2330,34;2025-02
+PED-0073;2025-02-08;Luminária LED;Casa Inteligente;CLI-081;Curitiba;site;2;149,77;concluido;299,54;2025-02
+PED-0309;2025-02-09;Monitor 24 Full HD;Eletrônicos;CLI-032;Brasília;aplicativo;4;904,65;concluido;3618,6;2025-02
+PED-0179;2025-02-09;Mouse Óptico;Acessórios;CLI-013;São Paulo;marketplace;2;132,25;concluido;264,5;2025-02
+PED-0018;2025-02-13;Mouse Óptico;Acessórios;CLI-009;Belo Horizonte;aplicativo;1;128,74;concluido;128,74;2025-02
+PED-0302;2025-02-13;Teclado Slim;Acessórios;CLI-038;Curitiba;site;4;225,65;concluido;902,6;2025-02
+PED-0090;2025-02-13;Teclado Slim;Acessórios;CLI-016;Salvador;aplicativo;3;232,58;cancelado;697,74;2025-02
+PED-0154;2025-02-16;Fone Sem Fio Pro;Eletrônicos;CLI-028;Salvador;loja física;1;299,82;concluido;299,82;2025-02
+PED-0350;2025-02-17;Monitor 24 Full HD;Eletrônicos;CLI-033;Rio de Janeiro;marketplace;3;845,68;concluido;2537,04;2025-02
+PED-0346;2025-02-17;Suporte Articulado;Utilidades;CLI-059;Recife;site;1;182,03;concluido;182,03;2025-02
+PED-0024;2025-02-18;Suporte Articulado;Utilidades;CLI-056;Recife;loja física;2;204,29;concluido;408,58;2025-02
+PED-0225;2025-02-19;Monitor 24 Full HD;Eletrônicos;CLI-050;Salvador;aplicativo;2;911,06;concluido;1822,12;2025-02
+PED-0117;2025-02-20;Mouse Óptico;Acessórios;CLI-013;Brasília;aplicativo;4;124,97;concluido;499,88;2025-02
+PED-0036;2025-02-21;Notebook Ultra 15;Eletrônicos;CLI-028;Porto Alegre;aplicativo;5;2932,11;concluido;14660,55;2025-02
+PED-0004;2025-02-22;Monitor 24 Full HD;Eletrônicos;CLI-013;Recife;marketplace;3;844,89;concluido;2534,67;2025-02
+PED-0354;2025-02-22;Luminária LED;Casa Inteligente;CLI-039;Belo Horizonte;loja física;1;138,26;concluido;138,26;2025-02
+PED-0380;2025-02-23;Luminária LED;Casa Inteligente;CLI-031;Salvador;loja física;3;166,73;concluido;500,19;2025-02
+PED-0269;2025-02-27;Cadeira Confort;Móveis;CLI-085;Salvador;site;2;1079,6;concluido;2159,2;2025-02
+PED-0260;2025-02-27;Cadeira Confort;Móveis;CLI-071;Curitiba;aplicativo;5;1057,45;concluido;5287,25;2025-02
+PED-0321;2025-03-01;Fone Sem Fio Pro;Eletrônicos;CLI-019;Recife;marketplace;1;312,12;cancelado;312,12;2025-03
+PED-0330;2025-03-02;Fone Sem Fio Pro;Eletrônicos;CLI-015;Belo Horizonte;marketplace;3;342,3;concluido;1026,9;2025-03
+PED-0369;2025-03-02;Teclado Slim;Acessórios;CLI-004;Recife;loja física;3;229,34;concluido;688,02;2025-03
+PED-0386;2025-03-03;Suporte Articulado;Utilidades;CLI-039;São Paulo;aplicativo;3;181,15;concluido;543,45;2025-03
+PED-0074;2025-03-03;Monitor 24 Full HD;Eletrônicos;CLI-073;São Paulo;marketplace;5;1001,2;cancelado;5006,0;2025-03
+PED-0367;2025-03-03;Notebook Ultra 15;Eletrônicos;CLI-018;São Paulo;aplicativo;2;2824,46;concluido;5648,92;2025-03
+PED-0389;2025-03-04;Suporte Articulado;Utilidades;CLI-029;Belo Horizonte;aplicativo;2;171,58;concluido;343,16;2025-03
+PED-0216;2025-03-05;Teclado Slim;Acessórios;CLI-039;Belo Horizonte;aplicativo;1;212,62;concluido;212,62;2025-03
+PED-0130;2025-03-05;Luminária LED;Casa Inteligente;CLI-034;Salvador;marketplace;5;135,43;concluido;677,15;2025-03
+PED-0113;2025-03-06;Teclado Slim;Acessórios;CLI-076;Recife;site;1;215,93;concluido;215,93;2025-03
+PED-0391;2025-03-07;Mouse Óptico;Acessórios;CLI-043;Rio de Janeiro;site;4;129,45;concluido;517,8;2025-03
+PED-0140;2025-03-09;Teclado Slim;Acessórios;CLI-031;Recife;site;1;195,61;concluido;195,61;2025-03
+PED-0262;2025-03-09;Suporte Articulado;Utilidades;CLI-059;São Paulo;loja física;4;204,34;concluido;817,36;2025-03
+PED-0352;2025-03-09;Notebook Ultra 15;Eletrônicos;CLI-067;Brasília;site;1;2755,2;concluido;2755,2;2025-03
+PED-0258;2025-03-10;Cadeira Confort;Móveis;CLI-059;Recife;loja física;2;1211,7;concluido;2423,4;2025-03
+PED-0038;2025-03-10;Monitor 24 Full HD;Eletrônicos;CLI-014;Belo Horizonte;marketplace;1;1019,53;concluido;1019,53;2025-03
+PED-0229;2025-03-10;Notebook Ultra 15;Eletrônicos;CLI-047;Salvador;marketplace;4;3213,08;cancelado;12852,32;2025-03
+PED-0311;2025-03-11;Suporte Articulado;Utilidades;CLI-078;Curitiba;loja física;5;182,38;concluido;911,9;2025-03
+PED-0288;2025-03-12;Notebook Ultra 15;Eletrônicos;CLI-030;Rio de Janeiro;aplicativo;4;3153,23;cancelado;12612,92;2025-03
+PED-0223;2025-03-15;Suporte Articulado;Utilidades;CLI-041;Recife;loja física;5;176,32;concluido;881,6;2025-03
+PED-0011;2025-03-15;Suporte Articulado;Utilidades;CLI-032;Porto Alegre;loja física;4;185,2;concluido;740,8;2025-03
+PED-0189;2025-03-18;Fone Sem Fio Pro;Eletrônicos;CLI-078;Salvador;site;2;289,97;concluido;579,94;2025-03
+PED-0365;2025-03-21;Fone Sem Fio Pro;Eletrônicos;CLI-051;Rio de Janeiro;marketplace;2;329,42;concluido;658,84;2025-03
+PED-0151;2025-03-21;Fone Sem Fio Pro;Eletrônicos;CLI-029;Rio de Janeiro;marketplace;2;334,76;concluido;669,52;2025-03
+PED-0032;2025-03-22;Suporte Articulado;Utilidades;CLI-066;Rio de Janeiro;aplicativo;5;190,17;concluido;950,85;2025-03
+PED-0093;2025-03-22;Mouse Óptico;Acessórios;CLI-058;Brasília;marketplace;1;108,5;concluido;108,5;2025-03
+PED-0399;2025-03-23;Cadeira Confort;Móveis;CLI-085;Curitiba;marketplace;2;1255,47;concluido;2510,94;2025-03
+PED-0180;2025-03-25;Teclado Slim;Acessórios;CLI-080;Belo Horizonte;loja física;2;221,3;concluido;442,6;2025-03
+PED-0072;2025-03-25;Teclado Slim;Acessórios;CLI-014;São Paulo;marketplace;1;221,76;cancelado;221,76;2025-03
+PED-0252;2025-03-25;Mouse Óptico;Acessórios;CLI-083;Porto Alegre;aplicativo;3;126,75;concluido;380,25;2025-03
+PED-0336;2025-03-28;Monitor 24 Full HD;Eletrônicos;CLI-073;Brasília;site;3;860,49;cancelado;2581,47;2025-03
+PED-0163;2025-03-29;Fone Sem Fio Pro;Eletrônicos;CLI-080;Brasília;marketplace;3;320,9;cancelado;962,7;2025-03
+PED-0249;2025-03-31;Mouse Óptico;Acessórios;CLI-023;São Paulo;loja física;1;118,89;concluido;118,89;2025-03
+PED-0167;2025-04-01;Teclado Slim;Acessórios;CLI-081;Brasília;loja física;1;229,89;cancelado;229,89;2025-04
+PED-0375;2025-04-02;Cadeira Confort;Móveis;CLI-067;São Paulo;loja física;1;1069,33;concluido;1069,33;2025-04
+PED-0291;2025-04-02;Notebook Ultra 15;Eletrônicos;CLI-013;Belo Horizonte;aplicativo;4;2963,85;concluido;11855,4;2025-04
+PED-0178;2025-04-03;Cadeira Confort;Móveis;CLI-044;Brasília;aplicativo;3;1040,24;cancelado;3120,72;2025-04
+PED-0067;2025-04-04;Luminária LED;Casa Inteligente;CLI-049;Recife;aplicativo;4;140,0;concluido;560,0;2025-04
+PED-0275;2025-04-05;Luminária LED;Casa Inteligente;CLI-061;Curitiba;aplicativo;4;140,5;concluido;562,0;2025-04
+PED-0081;2025-04-08;Monitor 24 Full HD;Eletrônicos;CLI-053;Brasília;aplicativo;5;934,95;concluido;4674,75;2025-04
+PED-0182;2025-04-10;Monitor 24 Full HD;Eletrônicos;CLI-074;Brasília;loja física;4;1027,15;concluido;4108,6;2025-04
+PED-0070;2025-04-13;Notebook Ultra 15;Eletrônicos;CLI-080;Belo Horizonte;aplicativo;2;3145,93;cancelado;6291,86;2025-04
+PED-0212;2025-04-13;Cadeira Confort;Móveis;CLI-031;Brasília;site;1;1181,27;cancelado;1181,27;2025-04
+PED-0039;2025-04-15;Monitor 24 Full HD;Eletrônicos;CLI-034;Brasília;marketplace;3;945,98;concluido;2837,94;2025-04
+PED-0277;2025-04-15;Teclado Slim;Acessórios;CLI-011;Brasília;marketplace;3;210,29;concluido;630,87;2025-04
+PED-0239;2025-04-17;Notebook Ultra 15;Eletrônicos;CLI-085;Brasília;loja física;5;3110,92;concluido;15554,6;2025-04
+PED-0010;2025-04-19;Cadeira Confort;Móveis;CLI-073;Recife;aplicativo;1;1150,33;cancelado;1150,33;2025-04
+PED-0280;2025-04-19;Monitor 24 Full HD;Eletrônicos;CLI-016;Brasília;aplicativo;1;1025,22;cancelado;1025,22;2025-04
+PED-0347;2025-04-19;Luminária LED;Casa Inteligente;CLI-042;Porto Alegre;marketplace;4;143,07;concluido;572,28;2025-04
+PED-0023;2025-04-20;Mouse Óptico;Acessórios;CLI-074;Brasília;aplicativo;4;111,51;concluido;446,04;2025-04
+PED-0009;2025-04-23;Suporte Articulado;Utilidades;CLI-008;Curitiba;site;5;184,45;concluido;922,25;2025-04
+PED-0125;2025-04-23;Mouse Óptico;Acessórios;CLI-080;Porto Alegre;aplicativo;3;120,95;concluido;362,85;2025-04
+PED-0273;2025-04-24;Teclado Slim;Acessórios;CLI-036;São Paulo;aplicativo;5;241,78;concluido;1208,9;2025-04
+PED-0187;2025-04-25;Luminária LED;Casa Inteligente;CLI-013;Recife;aplicativo;3;172,18;concluido;516,54;2025-04
+PED-0095;2025-04-26;Mouse Óptico;Acessórios;CLI-035;Belo Horizonte;site;5;115,72;concluido;578,6;2025-04
+PED-0246;2025-04-26;Mouse Óptico;Acessórios;CLI-007;Rio de Janeiro;loja física;5;110,47;concluido;552,35;2025-04
+PED-0022;2025-04-28;Fone Sem Fio Pro;Eletrônicos;CLI-005;Recife;site;1;345,17;concluido;345,17;2025-04
+PED-0002;2025-04-30;Notebook Ultra 15;Eletrônicos;CLI-004;Curitiba;loja física;2;2622,53;concluido;5245,06;2025-04
+PED-0166;2025-05-01;Cadeira Confort;Móveis;CLI-033;Curitiba;aplicativo;2;1135,94;concluido;2271,88;2025-05
+PED-0044;2025-05-02;Luminária LED;Casa Inteligente;CLI-023;Salvador;site;2;171,4;cancelado;342,8;2025-05
+PED-0383;2025-05-02;Notebook Ultra 15;Eletrônicos;CLI-041;Salvador;marketplace;2;2915,28;concluido;5830,56;2025-05
+PED-0315;2025-05-04;Suporte Articulado;Utilidades;CLI-020;Salvador;loja física;3;173,31;concluido;519,93;2025-05
+PED-0298;2025-05-04;Fone Sem Fio Pro;Eletrônicos;CLI-050;Recife;loja física;5;312,43;concluido;1562,15;2025-05
+PED-0360;2025-05-04;Mouse Óptico;Acessórios;CLI-077;Rio de Janeiro;site;1;117,73;concluido;117,73;2025-05
+PED-0108;2025-05-05;Luminária LED;Casa Inteligente;CLI-019;Salvador;aplicativo;4;166,19;concluido;664,76;2025-05
+PED-0164;2025-05-05;Fone Sem Fio Pro;Eletrônicos;CLI-052;Rio de Janeiro;loja física;1;323,44;concluido;323,44;2025-05
+PED-0324;2025-05-05;Fone Sem Fio Pro;Eletrônicos;CLI-071;Belo Horizonte;marketplace;2;342,71;concluido;685,42;2025-05
+PED-0285;2025-05-06;Cadeira Confort;Móveis;CLI-084;Recife;marketplace;5;1101,13;concluido;5505,65;2025-05
+PED-0001;2025-05-06;Fone Sem Fio Pro;Eletrônicos;CLI-014;Rio de Janeiro;loja física;3;290,45;concluido;871,35;2025-05
+PED-0259;2025-05-07;Suporte Articulado;Utilidades;CLI-077;Rio de Janeiro;loja física;2;201,96;concluido;403,92;2025-05
+PED-0358;2025-05-08;Teclado Slim;Acessórios;CLI-077;Porto Alegre;site;1;202,87;concluido;202,87;2025-05
+PED-0026;2025-05-08;Luminária LED;Casa Inteligente;CLI-069;Brasília;aplicativo;1;162,2;concluido;162,2;2025-05
+PED-0027;2025-05-08;Luminária LED;Casa Inteligente;CLI-010;Brasília;site;4;141,79;cancelado;567,16;2025-05
+PED-0396;2025-05-08;Mouse Óptico;Acessórios;CLI-070;São Paulo;loja física;5;121,98;concluido;609,9;2025-05
+PED-0208;2025-05-08;Luminária LED;Casa Inteligente;CLI-004;Belo Horizonte;loja física;3;146,69;cancelado;440,07;2025-05
+PED-0121;2025-05-11;Suporte Articulado;Utilidades;CLI-060;Porto Alegre;aplicativo;4;196,43;concluido;785,72;2025-05
+PED-0263;2025-05-11;Monitor 24 Full HD;Eletrônicos;CLI-028;Rio de Janeiro;site;4;972,63;cancelado;3890,52;2025-05
+PED-0050;2025-05-11;Luminária LED;Casa Inteligente;CLI-056;São Paulo;aplicativo;2;168,62;concluido;337,24;2025-05
+PED-0319;2025-05-13;Luminária LED;Casa Inteligente;CLI-067;Curitiba;loja física;1;138,88;concluido;138,88;2025-05
+PED-0255;2025-05-14;Cadeira Confort;Móveis;CLI-058;Porto Alegre;marketplace;1;1304,05;concluido;1304,05;2025-05
+PED-0209;2025-05-15;Luminária LED;Casa Inteligente;CLI-058;Curitiba;marketplace;1;169,15;concluido;169,15;2025-05
+PED-0328;2025-05-15;Cadeira Confort;Móveis;CLI-063;Recife;loja física;1;1091,66;concluido;1091,66;2025-05
+PED-0019;2025-05-16;Suporte Articulado;Utilidades;CLI-078;Salvador;aplicativo;2;210,75;concluido;421,5;2025-05
+PED-0220;2025-05-16;Fone Sem Fio Pro;Eletrônicos;CLI-074;Salvador;site;5;292,09;concluido;1460,45;2025-05
+PED-0078;2025-05-18;Luminária LED;Casa Inteligente;CLI-032;Rio de Janeiro;marketplace;5;165,85;concluido;829,25;2025-05
+PED-0308;2025-05-18;Teclado Slim;Acessórios;CLI-009;Belo Horizonte;loja física;3;197,13;concluido;591,39;2025-05
+PED-0084;2025-05-19;Cadeira Confort;Móveis;CLI-030;Rio de Janeiro;aplicativo;4;1136,15;concluido;4544,6;2025-05
+PED-0245;2025-05-19;Mouse Óptico;Acessórios;CLI-035;Belo Horizonte;site;5;109,31;cancelado;546,55;2025-05
+PED-0157;2025-05-20;Suporte Articulado;Utilidades;CLI-066;Rio de Janeiro;marketplace;4;195,0;concluido;780,0;2025-05
+PED-0218;2025-05-21;Monitor 24 Full HD;Eletrônicos;CLI-039;Rio de Janeiro;aplicativo;5;854,07;concluido;4270,35;2025-05
+PED-0124;2025-05-21;Monitor 24 Full HD;Eletrônicos;CLI-007;Brasília;marketplace;4;814,85;concluido;3259,4;2025-05
+PED-0040;2025-05-22;Notebook Ultra 15;Eletrônicos;CLI-043;Belo Horizonte;marketplace;4;2667,69;concluido;10670,76;2025-05
+PED-0068;2025-05-23;Suporte Articulado;Utilidades;CLI-054;Porto Alegre;site;4;182,01;concluido;728,04;2025-05
+PED-0231;2025-05-24;Luminária LED;Casa Inteligente;CLI-080;Rio de Janeiro;aplicativo;5;153,81;cancelado;769,05;2025-05
+PED-0061;2025-05-27;Mouse Óptico;Acessórios;CLI-043;Recife;site;1;111,39;concluido;111,39;2025-05
+PED-0199;2025-05-27;Notebook Ultra 15;Eletrônicos;CLI-007;Recife;marketplace;2;3145,25;concluido;6290,5;2025-05
+PED-0105;2025-05-28;Mouse Óptico;Acessórios;CLI-063;Rio de Janeiro;site;2;111,18;concluido;222,36;2025-05
+PED-0248;2025-05-28;Suporte Articulado;Utilidades;CLI-083;São Paulo;site;2;188,99;concluido;377,98;2025-05
+PED-0221;2025-05-29;Suporte Articulado;Utilidades;CLI-039;Brasília;aplicativo;5;208,07;concluido;1040,35;2025-05
+PED-0128;2025-06-01;Teclado Slim;Acessórios;CLI-044;Rio de Janeiro;loja física;4;203,36;concluido;813,44;2025-06
+PED-0086;2025-06-01;Monitor 24 Full HD;Eletrônicos;CLI-023;Porto Alegre;site;2;1030,5;concluido;2061,0;2025-06
+PED-0091;2025-06-02;Luminária LED;Casa Inteligente;CLI-055;Porto Alegre;site;4;151,79;cancelado;607,16;2025-06
+PED-0338;2025-06-02;Luminária LED;Casa Inteligente;CLI-005;Brasília;marketplace;2;138,75;cancelado;277,5;2025-06
+PED-0064;2025-06-02;Luminária LED;Casa Inteligente;CLI-054;Curitiba;loja física;3;152,78;concluido;458,34;2025-06
+PED-0377;2025-06-05;Cadeira Confort;Móveis;CLI-032;Brasília;marketplace;5;1092,69;concluido;5463,45;2025-06
+PED-0053;2025-06-05;Monitor 24 Full HD;Eletrônicos;CLI-056;Recife;loja física;1;901,27;concluido;901,27;2025-06
+PED-0304;2025-06-07;Cadeira Confort;Móveis;CLI-035;Rio de Janeiro;aplicativo;1;1065,63;concluido;1065,63;2025-06
+PED-0126;2025-06-08;Fone Sem Fio Pro;Eletrônicos;CLI-005;Recife;aplicativo;1;360,84;cancelado;360,84;2025-06
+PED-0155;2025-06-09;Suporte Articulado;Utilidades;CLI-073;Rio de Janeiro;site;3;182,66;concluido;547,98;2025-06
+PED-0376;2025-06-09;Fone Sem Fio Pro;Eletrônicos;CLI-071;Brasília;site;3;358,72;concluido;1076,16;2025-06
+PED-0283;2025-06-10;Cadeira Confort;Móveis;CLI-073;Curitiba;aplicativo;3;1297,87;concluido;3893,61;2025-06
+PED-0226;2025-06-10;Teclado Slim;Acessórios;CLI-021;Brasília;loja física;5;232,7;concluido;1163,5;2025-06
+PED-0385;2025-06-10;Fone Sem Fio Pro;Eletrônicos;CLI-069;Recife;aplicativo;4;301,62;concluido;1206,48;2025-06
+PED-0312;2025-06-13;Cadeira Confort;Móveis;CLI-082;Brasília;aplicativo;4;1086,07;concluido;4344,28;2025-06
+PED-0272;2025-06-13;Mouse Óptico;Acessórios;CLI-042;Curitiba;marketplace;5;126,95;concluido;634,75;2025-06
+PED-0234;2025-06-13;Teclado Slim;Acessórios;CLI-079;Porto Alegre;marketplace;5;207,1;concluido;1035,5;2025-06
+PED-0098;2025-06-15;Fone Sem Fio Pro;Eletrônicos;CLI-004;Rio de Janeiro;aplicativo;4;336,37;concluido;1345,48;2025-06
+PED-0118;2025-06-16;Monitor 24 Full HD;Eletrônicos;CLI-038;Recife;marketplace;1;1013,16;cancelado;1013,16;2025-06
+PED-0048;2025-06-19;Luminária LED;Casa Inteligente;CLI-015;Porto Alegre;aplicativo;5;160,37;cancelado;801,85;2025-06
+PED-0165;2025-06-20;Monitor 24 Full HD;Eletrônicos;CLI-010;Rio de Janeiro;aplicativo;2;977,7;concluido;1955,4;2025-06
+PED-0233;2025-06-20;Notebook Ultra 15;Eletrônicos;CLI-067;Brasília;aplicativo;2;2633,73;cancelado;5267,46;2025-06
+PED-0115;2025-06-23;Suporte Articulado;Utilidades;CLI-051;Rio de Janeiro;marketplace;3;203,08;concluido;609,24;2025-06
+PED-0147;2025-06-23;Suporte Articulado;Utilidades;CLI-052;Salvador;site;4;208,02;cancelado;832,08;2025-06
+PED-0153;2025-06-23;Notebook Ultra 15;Eletrônicos;CLI-024;Belo Horizonte;loja física;3;2731,35;concluido;8194,05;2025-06
+PED-0300;2025-06-24;Luminária LED;Casa Inteligente;CLI-079;Salvador;marketplace;1;143,61;concluido;143,61;2025-06
+PED-0348;2025-06-25;Teclado Slim;Acessórios;CLI-007;São Paulo;site;4;219,66;cancelado;878,64;2025-06
+PED-0397;2025-06-26;Cadeira Confort;Móveis;CLI-065;Recife;loja física;4;1172,91;cancelado;4691,64;2025-06
+PED-0243;2025-06-26;Luminária LED;Casa Inteligente;CLI-019;Porto Alegre;site;4;168,48;cancelado;673,92;2025-06
+PED-0274;2025-06-26;Luminária LED;Casa Inteligente;CLI-049;Recife;loja física;1;155,74;cancelado;155,74;2025-06
+PED-0244;2025-06-27;Monitor 24 Full HD;Eletrônicos;CLI-084;Porto Alegre;loja física;1;1024,83;cancelado;1024,83;2025-06
+PED-0379;2025-06-27;Luminária LED;Casa Inteligente;CLI-002;Recife;site;5;135,81;concluido;679,05;2025-06
+PED-0217;2025-06-27;Cadeira Confort;Móveis;CLI-067;Porto Alegre;site;2;1303,74;cancelado;2607,48;2025-06
+PED-0176;2025-06-29;Fone Sem Fio Pro;Eletrônicos;CLI-084;Salvador;aplicativo;2;335,14;concluido;670,28;2025-06
+PED-0341;2025-06-29;Mouse Óptico;Acessórios;CLI-077;Belo Horizonte;marketplace;5;126,66;concluido;633,3;2025-06
+PED-0329;2025-06-30;Luminária LED;Casa Inteligente;CLI-080;Belo Horizonte;marketplace;3;156,91;cancelado;470,73;2025-06
+PED-0192;2025-06-30;Monitor 24 Full HD;Eletrônicos;CLI-054;Belo Horizonte;site;5;906,48;concluido;4532,4;2025-06
+PED-0292;2025-07-01;Mouse Óptico;Acessórios;CLI-051;Rio de Janeiro;marketplace;3;121,32;concluido;363,96;2025-07
+PED-0393;2025-07-01;Luminária LED;Casa Inteligente;CLI-024;Porto Alegre;marketplace;2;160,51;concluido;321,02;2025-07
+PED-0387;2025-07-02;Cadeira Confort;Móveis;CLI-007;Porto Alegre;marketplace;2;1077,64;concluido;2155,28;2025-07
+PED-0043;2025-07-03;Monitor 24 Full HD;Eletrônicos;CLI-032;Rio de Janeiro;marketplace;1;891,95;concluido;891,95;2025-07
+PED-0017;2025-07-05;Cadeira Confort;Móveis;CLI-040;Curitiba;site;1;1175,47;cancelado;1175,47;2025-07
+PED-0206;2025-07-05;Teclado Slim;Acessórios;CLI-073;São Paulo;aplicativo;3;193,35;concluido;580,05;2025-07
+PED-0373;2025-07-06;Notebook Ultra 15;Eletrônicos;CLI-020;Belo Horizonte;site;4;2777,69;concluido;11110,76;2025-07
+PED-0313;2025-07-06;Cadeira Confort;Móveis;CLI-073;Curitiba;aplicativo;4;1143,12;concluido;4572,48;2025-07
+PED-0337;2025-07-07;Fone Sem Fio Pro;Eletrônicos;CLI-006;Brasília;aplicativo;5;309,91;concluido;1549,55;2025-07
+PED-0037;2025-07-09;Cadeira Confort;Móveis;CLI-057;Porto Alegre;site;2;1288,25;concluido;2576,5;2025-07
+PED-0149;2025-07-10;Fone Sem Fio Pro;Eletrônicos;CLI-072;São Paulo;marketplace;1;295,92;cancelado;295,92;2025-07
+PED-0184;2025-07-10;Monitor 24 Full HD;Eletrônicos;CLI-014;Rio de Janeiro;marketplace;4;821,65;concluido;3286,6;2025-07
+PED-0289;2025-07-11;Notebook Ultra 15;Eletrônicos;CLI-082;Brasília;loja física;4;2759,02;concluido;11036,08;2025-07
+PED-0148;2025-07-11;Cadeira Confort;Móveis;CLI-061;Rio de Janeiro;site;3;1157,69;cancelado;3473,07;2025-07
+PED-0194;2025-07-11;Suporte Articulado;Utilidades;CLI-003;Recife;site;4;168,88;concluido;675,52;2025-07
+PED-0266;2025-07-12;Luminária LED;Casa Inteligente;CLI-085;Belo Horizonte;marketplace;4;151,72;concluido;606,88;2025-07
+PED-0237;2025-07-14;Suporte Articulado;Utilidades;CLI-032;São Paulo;site;5;174,76;concluido;873,8;2025-07
+PED-0361;2025-07-18;Cadeira Confort;Móveis;CLI-073;Salvador;marketplace;2;1303,5;cancelado;2607,0;2025-07
+PED-0267;2025-07-21;Fone Sem Fio Pro;Eletrônicos;CLI-029;São Paulo;site;5;302,75;concluido;1513,75;2025-07
+PED-0198;2025-07-23;Cadeira Confort;Móveis;CLI-070;Brasília;marketplace;5;1303,34;cancelado;6516,7;2025-07
+PED-0200;2025-07-24;Fone Sem Fio Pro;Eletrônicos;CLI-050;Recife;aplicativo;4;352,5;concluido;1410,0;2025-07
+PED-0047;2025-07-24;Mouse Óptico;Acessórios;CLI-009;Porto Alegre;marketplace;2;109,91;concluido;219,82;2025-07
+PED-0089;2025-07-25;Suporte Articulado;Utilidades;CLI-074;São Paulo;aplicativo;1;172,15;concluido;172,15;2025-07
+PED-0254;2025-07-25;Luminária LED;Casa Inteligente;CLI-024;Belo Horizonte;loja física;1;154,22;concluido;154,22;2025-07
+PED-0033;2025-07-26;Fone Sem Fio Pro;Eletrônicos;CLI-073;Curitiba;site;2;336,13;concluido;672,26;2025-07
+PED-0345;2025-07-26;Luminária LED;Casa Inteligente;CLI-036;Recife;loja física;1;151,85;concluido;151,85;2025-07
+PED-0325;2025-07-27;Luminária LED;Casa Inteligente;CLI-024;Salvador;loja física;2;170,83;concluido;341,66;2025-07
+PED-0257;2025-07-27;Fone Sem Fio Pro;Eletrônicos;CLI-040;Rio de Janeiro;marketplace;2;325,74;concluido;651,48;2025-07
+PED-0174;2025-07-29;Cadeira Confort;Móveis;CLI-077;São Paulo;marketplace;4;1298,91;concluido;5195,64;2025-07
+PED-0119;2025-07-30;Luminária LED;Casa Inteligente;CLI-024;Belo Horizonte;aplicativo;5;140,37;concluido;701,85;2025-07
+PED-0356;2025-07-30;Cadeira Confort;Móveis;CLI-057;Curitiba;site;2;1242,7;concluido;2485,4;2025-07
+PED-0045;2025-07-30;Teclado Slim;Acessórios;CLI-032;Porto Alegre;aplicativo;3;228,65;cancelado;685,95;2025-07
+PED-0290;2025-07-30;Notebook Ultra 15;Eletrônicos;CLI-068;Porto Alegre;marketplace;5;2605,78;concluido;13028,9;2025-07
+PED-0063;2025-08-01;Luminária LED;Casa Inteligente;CLI-054;Salvador;site;4;147,31;concluido;589,24;2025-08
+PED-0127;2025-08-01;Fone Sem Fio Pro;Eletrônicos;CLI-017;Recife;marketplace;3;361,33;concluido;1083,99;2025-08
+PED-0109;2025-08-01;Teclado Slim;Acessórios;CLI-065;Porto Alegre;site;3;235,37;concluido;706,11;2025-08
+PED-0374;2025-08-02;Luminária LED;Casa Inteligente;CLI-041;Porto Alegre;site;2;143,32;cancelado;286,64;2025-08
+PED-0238;2025-08-03;Mouse Óptico;Acessórios;CLI-027;Salvador;loja física;3;104,04;concluido;312,12;2025-08
+PED-0134;2025-08-03;Suporte Articulado;Utilidades;CLI-020;Salvador;site;5;184,06;concluido;920,3;2025-08
+PED-0141;2025-08-04;Teclado Slim;Acessórios;CLI-009;Brasília;loja física;2;203,8;concluido;407,6;2025-08
+PED-0353;2025-08-05;Notebook Ultra 15;Eletrônicos;CLI-062;Rio de Janeiro;aplicativo;1;3103,57;concluido;3103,57;2025-08
+PED-0268;2025-08-06;Monitor 24 Full HD;Eletrônicos;CLI-030;Curitiba;loja física;5;914,07;concluido;4570,35;2025-08
+PED-0203;2025-08-07;Monitor 24 Full HD;Eletrônicos;CLI-057;Recife;loja física;5;878,86;concluido;4394,3;2025-08
+PED-0392;2025-08-10;Suporte Articulado;Utilidades;CLI-051;Brasília;site;5;169,21;cancelado;846,05;2025-08
+PED-0049;2025-08-11;Monitor 24 Full HD;Eletrônicos;CLI-041;Salvador;site;5;818,52;concluido;4092,6;2025-08
+PED-0100;2025-08-12;Monitor 24 Full HD;Eletrônicos;CLI-063;Rio de Janeiro;loja física;5;850,74;concluido;4253,7;2025-08
+PED-0173;2025-08-13;Notebook Ultra 15;Eletrônicos;CLI-079;Belo Horizonte;marketplace;4;2779,99;concluido;11119,96;2025-08
+PED-0339;2025-08-13;Cadeira Confort;Móveis;CLI-016;Curitiba;aplicativo;1;1282,88;cancelado;1282,88;2025-08
+PED-0349;2025-08-14;Suporte Articulado;Utilidades;CLI-055;Curitiba;aplicativo;2;167,61;concluido;335,22;2025-08
+PED-0169;2025-08-15;Teclado Slim;Acessórios;CLI-036;São Paulo;marketplace;4;213,0;concluido;852,0;2025-08
+PED-0261;2025-08-15;Teclado Slim;Acessórios;CLI-027;Brasília;site;5;207,11;concluido;1035,55;2025-08
+PED-0207;2025-08-16;Suporte Articulado;Utilidades;CLI-074;Belo Horizonte;marketplace;3;210,84;concluido;632,52;2025-08
+PED-0181;2025-08-16;Notebook Ultra 15;Eletrônicos;CLI-058;Curitiba;aplicativo;2;2897,85;concluido;5795,7;2025-08
+PED-0082;2025-08-18;Suporte Articulado;Utilidades;CLI-012;Porto Alegre;aplicativo;4;196,8;cancelado;787,2;2025-08
+PED-0326;2025-08-19;Notebook Ultra 15;Eletrônicos;CLI-050;São Paulo;aplicativo;2;3133,76;concluido;6267,52;2025-08
+PED-0185;2025-08-19;Fone Sem Fio Pro;Eletrônicos;CLI-019;Salvador;site;3;349,59;cancelado;1048,77;2025-08
+PED-0060;2025-08-19;Teclado Slim;Acessórios;CLI-032;Porto Alegre;loja física;4;229,02;concluido;916,08;2025-08
+PED-0172;2025-08-19;Suporte Articulado;Utilidades;CLI-044;Rio de Janeiro;aplicativo;1;190,1;concluido;190,1;2025-08
+PED-0142;2025-08-20;Cadeira Confort;Móveis;CLI-079;São Paulo;marketplace;1;1182,56;concluido;1182,56;2025-08
+PED-0388;2025-08-20;Teclado Slim;Acessórios;CLI-071;Curitiba;site;4;191,45;concluido;765,8;2025-08
+PED-0137;2025-08-21;Luminária LED;Casa Inteligente;CLI-028;São Paulo;site;1;145,25;concluido;145,25;2025-08
+PED-0286;2025-08-24;Suporte Articulado;Utilidades;CLI-046;Belo Horizonte;aplicativo;4;211,66;concluido;846,64;2025-08
+PED-0276;2025-08-26;Monitor 24 Full HD;Eletrônicos;CLI-072;Salvador;loja física;2;1002,84;cancelado;2005,68;2025-08
+PED-0058;2025-08-26;Luminária LED;Casa Inteligente;CLI-032;Rio de Janeiro;loja física;5;143,11;concluido;715,55;2025-08
+PED-0215;2025-08-27;Cadeira Confort;Móveis;CLI-045;Belo Horizonte;aplicativo;4;1219,67;concluido;4878,68;2025-08
+PED-0213;2025-08-28;Cadeira Confort;Móveis;CLI-071;Belo Horizonte;site;3;1194,28;cancelado;3582,84;2025-08
+PED-0046;2025-08-29;Fone Sem Fio Pro;Eletrônicos;CLI-059;Recife;marketplace;1;319,1;concluido;319,1;2025-08
+PED-0235;2025-09-01;Suporte Articulado;Utilidades;CLI-048;Recife;site;3;199,71;cancelado;599,13;2025-09
+PED-0294;2025-09-01;Luminária LED;Casa Inteligente;CLI-002;Belo Horizonte;site;5;149,12;concluido;745,6;2025-09
+PED-0296;2025-09-01;Mouse Óptico;Acessórios;CLI-010;Porto Alegre;site;5;129,41;concluido;647,05;2025-09
+PED-0088;2025-09-03;Notebook Ultra 15;Eletrônicos;CLI-024;São Paulo;marketplace;4;3015,76;concluido;12063,04;2025-09
+PED-0316;2025-09-03;Fone Sem Fio Pro;Eletrônicos;CLI-069;Salvador;site;5;324,43;concluido;1622,15;2025-09
+PED-0123;2025-09-05;Monitor 24 Full HD;Eletrônicos;CLI-049;Recife;marketplace;4;854,73;concluido;3418,92;2025-09
+PED-0158;2025-09-07;Luminária LED;Casa Inteligente;CLI-040;São Paulo;aplicativo;5;139,07;concluido;695,35;2025-09
+PED-0080;2025-09-07;Suporte Articulado;Utilidades;CLI-034;Recife;marketplace;2;206,3;concluido;412,6;2025-09
+PED-0344;2025-09-08;Mouse Óptico;Acessórios;CLI-081;Porto Alegre;loja física;4;125,39;concluido;501,56;2025-09
+PED-0301;2025-09-09;Notebook Ultra 15;Eletrônicos;CLI-071;Salvador;loja física;4;3059,15;concluido;12236,6;2025-09
+PED-0133;2025-09-10;Notebook Ultra 15;Eletrônicos;CLI-031;Belo Horizonte;loja física;3;3284,67;concluido;9854,01;2025-09
+PED-0057;2025-09-11;Mouse Óptico;Acessórios;CLI-019;São Paulo;site;4;124,15;concluido;496,6;2025-09
+PED-0160;2025-09-12;Monitor 24 Full HD;Eletrônicos;CLI-023;Belo Horizonte;loja física;1;883,73;concluido;883,73;2025-09
+PED-0371;2025-09-13;Suporte Articulado;Utilidades;CLI-022;Recife;aplicativo;1;190,53;cancelado;190,53;2025-09
+PED-0299;2025-09-14;Teclado Slim;Acessórios;CLI-045;São Paulo;site;1;231,49;concluido;231,49;2025-09
+PED-0334;2025-09-16;Mouse Óptico;Acessórios;CLI-053;Brasília;loja física;5;126,94;concluido;634,7;2025-09
+PED-0363;2025-09-17;Notebook Ultra 15;Eletrônicos;CLI-065;Salvador;loja física;4;3267,56;concluido;13070,24;2025-09
+PED-0075;2025-09-17;Luminária LED;Casa Inteligente;CLI-002;Salvador;loja física;1;159,7;concluido;159,7;2025-09
+PED-0012;2025-09-18;Luminária LED;Casa Inteligente;CLI-007;Rio de Janeiro;aplicativo;2;148,48;concluido;296,96;2025-09
+PED-0359;2025-09-18;Monitor 24 Full HD;Eletrônicos;CLI-051;Porto Alegre;site;5;856,13;concluido;4280,65;2025-09
+PED-0054;2025-09-19;Suporte Articulado;Utilidades;CLI-022;Rio de Janeiro;marketplace;2;187,35;concluido;374,7;2025-09
+PED-0282;2025-09-20;Cadeira Confort;Móveis;CLI-060;Rio de Janeiro;loja física;3;1123,67;cancelado;3371,01;2025-09
+PED-0103;2025-09-21;Cadeira Confort;Móveis;CLI-001;Brasília;loja física;4;1068,33;cancelado;4273,32;2025-09
+PED-0342;2025-09-21;Monitor 24 Full HD;Eletrônicos;CLI-013;Belo Horizonte;loja física;3;875,0;cancelado;2625,0;2025-09
+PED-0368;2025-09-22;Suporte Articulado;Utilidades;CLI-034;Belo Horizonte;marketplace;5;211,03;cancelado;1055,15;2025-09
+PED-0201;2025-09-23;Suporte Articulado;Utilidades;CLI-011;Salvador;site;3;198,94;concluido;596,82;2025-09
+PED-0322;2025-09-24;Cadeira Confort;Móveis;CLI-061;Rio de Janeiro;loja física;2;1165,91;concluido;2331,82;2025-09
+PED-0251;2025-09-26;Monitor 24 Full HD;Eletrônicos;CLI-018;Brasília;marketplace;5;912,13;concluido;4560,65;2025-09
+PED-0214;2025-09-27;Fone Sem Fio Pro;Eletrônicos;CLI-053;Rio de Janeiro;aplicativo;4;313,23;concluido;1252,92;2025-09
+PED-0183;2025-09-28;Monitor 24 Full HD;Eletrônicos;CLI-021;Curitiba;aplicativo;5;984,97;concluido;4924,85;2025-09
+PED-0240;2025-09-30;Cadeira Confort;Móveis;CLI-046;Porto Alegre;loja física;4;1310,05;concluido;5240,2;2025-09
+PED-0005;2025-10-02;Monitor 24 Full HD;Eletrônicos;CLI-049;Rio de Janeiro;marketplace;4;991,49;concluido;3965,96;2025-10
+PED-0364;2025-10-03;Luminária LED;Casa Inteligente;CLI-036;Rio de Janeiro;marketplace;5;138,0;concluido;690,0;2025-10
+PED-0271;2025-10-04;Notebook Ultra 15;Eletrônicos;CLI-008;Belo Horizonte;marketplace;2;2891,64;concluido;5783,28;2025-10
+PED-0264;2025-10-05;Luminária LED;Casa Inteligente;CLI-009;Brasília;site;1;147,82;cancelado;147,82;2025-10
+PED-0031;2025-10-05;Mouse Óptico;Acessórios;CLI-041;São Paulo;site;5;131,35;concluido;656,75;2025-10
+PED-0211;2025-10-05;Cadeira Confort;Móveis;CLI-039;Belo Horizonte;aplicativo;5;1238,99;concluido;6194,95;2025-10
+PED-0116;2025-10-05;Luminária LED;Casa Inteligente;CLI-009;Curitiba;marketplace;4;170,67;concluido;682,68;2025-10
+PED-0111;2025-10-06;Suporte Articulado;Utilidades;CLI-042;Curitiba;aplicativo;5;182,86;concluido;914,3;2025-10
+PED-0193;2025-10-06;Cadeira Confort;Móveis;CLI-065;São Paulo;loja física;5;1054,46;concluido;5272,3;2025-10
+PED-0202;2025-10-07;Luminária LED;Casa Inteligente;CLI-014;Rio de Janeiro;marketplace;2;157,49;concluido;314,98;2025-10
+PED-0378;2025-10-07;Suporte Articulado;Utilidades;CLI-032;Belo Horizonte;site;2;213,11;concluido;426,22;2025-10
+PED-0145;2025-10-08;Teclado Slim;Acessórios;CLI-049;Porto Alegre;loja física;5;204,31;concluido;1021,55;2025-10
+PED-0102;2025-10-09;Suporte Articulado;Utilidades;CLI-012;Recife;marketplace;4;180,22;concluido;720,88;2025-10
+PED-0281;2025-10-10;Mouse Óptico;Acessórios;CLI-037;Salvador;loja física;2;114,9;concluido;229,8;2025-10
+PED-0106;2025-10-10;Mouse Óptico;Acessórios;CLI-053;Rio de Janeiro;aplicativo;3;123,91;concluido;371,73;2025-10
+PED-0052;2025-10-11;Luminária LED;Casa Inteligente;CLI-054;Salvador;aplicativo;3;147,13;concluido;441,39;2025-10
+PED-0087;2025-10-11;Teclado Slim;Acessórios;CLI-017;Brasília;site;1;204,27;concluido;204,27;2025-10
+PED-0332;2025-10-12;Suporte Articulado;Utilidades;CLI-037;Belo Horizonte;aplicativo;2;196,32;concluido;392,64;2025-10
+PED-0241;2025-10-13;Mouse Óptico;Acessórios;CLI-039;Porto Alegre;aplicativo;3;131,02;concluido;393,06;2025-10
+PED-0305;2025-10-13;Fone Sem Fio Pro;Eletrônicos;CLI-053;Rio de Janeiro;site;4;303,46;concluido;1213,84;2025-10
+PED-0232;2025-10-13;Fone Sem Fio Pro;Eletrônicos;CLI-019;Curitiba;loja física;3;320,01;cancelado;960,03;2025-10
+PED-0059;2025-10-14;Teclado Slim;Acessórios;CLI-057;Salvador;loja física;5;232,06;concluido;1160,3;2025-10
+PED-0307;2025-10-14;Monitor 24 Full HD;Eletrônicos;CLI-032;Belo Horizonte;loja física;1;903,01;cancelado;903,01;2025-10
+PED-0242;2025-10-14;Suporte Articulado;Utilidades;CLI-036;Porto Alegre;site;3;181,55;cancelado;544,65;2025-10
+PED-0224;2025-10-15;Teclado Slim;Acessórios;CLI-031;Brasília;site;5;229,92;concluido;1149,6;2025-10
+PED-0230;2025-10-15;Notebook Ultra 15;Eletrônicos;CLI-071;Porto Alegre;site;5;2890,42;concluido;14452,1;2025-10
+PED-0071;2025-10-16;Teclado Slim;Acessórios;CLI-060;Porto Alegre;marketplace;1;214,78;cancelado;214,78;2025-10
+PED-0335;2025-10-17;Suporte Articulado;Utilidades;CLI-029;Porto Alegre;site;1;189,51;concluido;189,51;2025-10
+PED-0034;2025-10-17;Fone Sem Fio Pro;Eletrônicos;CLI-034;Curitiba;marketplace;5;322,04;concluido;1610,2;2025-10
+PED-0138;2025-10-17;Cadeira Confort;Móveis;CLI-071;Curitiba;aplicativo;2;1105,03;concluido;2210,06;2025-10
+PED-0295;2025-10-17;Suporte Articulado;Utilidades;CLI-013;São Paulo;aplicativo;3;206,04;cancelado;618,12;2025-10
+PED-0253;2025-10-18;Notebook Ultra 15;Eletrônicos;CLI-025;Belo Horizonte;loja física;3;3133,21;concluido;9399,63;2025-10
+PED-0079;2025-10-19;Suporte Articulado;Utilidades;CLI-049;Recife;site;4;178,16;concluido;712,64;2025-10
+PED-0152;2025-10-21;Cadeira Confort;Móveis;CLI-055;São Paulo;marketplace;3;1068,03;concluido;3204,09;2025-10
+PED-0400;2025-10-22;Notebook Ultra 15;Eletrônicos;CLI-050;Recife;aplicativo;2;3153,03;cancelado;6306,06;2025-10
+PED-0162;2025-10-22;Suporte Articulado;Utilidades;CLI-052;Salvador;marketplace;3;209,56;concluido;628,68;2025-10
+PED-0099;2025-10-23;Notebook Ultra 15;Eletrônicos;CLI-023;Brasília;loja física;3;3323,19;concluido;9969,57;2025-10
+PED-0327;2025-10-23;Mouse Óptico;Acessórios;CLI-069;Belo Horizonte;marketplace;1;111,5;concluido;111,5;2025-10
+PED-0284;2025-10-24;Notebook Ultra 15;Eletrônicos;CLI-038;Belo Horizonte;aplicativo;5;2789,41;concluido;13947,05;2025-10
+PED-0110;2025-10-24;Monitor 24 Full HD;Eletrônicos;CLI-063;Belo Horizonte;loja física;5;973,25;cancelado;4866,25;2025-10
+PED-0382;2025-10-25;Cadeira Confort;Móveis;CLI-018;Salvador;site;1;1166,81;concluido;1166,81;2025-10
+PED-0195;2025-10-25;Cadeira Confort;Móveis;CLI-043;Belo Horizonte;site;1;1104,32;concluido;1104,32;2025-10
+PED-0042;2025-10-26;Teclado Slim;Acessórios;CLI-056;Belo Horizonte;site;3;218,58;concluido;655,74;2025-10
+PED-0390;2025-10-26;Luminária LED;Casa Inteligente;CLI-010;São Paulo;site;1;148,86;concluido;148,86;2025-10
+PED-0122;2025-10-28;Fone Sem Fio Pro;Eletrônicos;CLI-055;Porto Alegre;loja física;3;323,84;concluido;971,52;2025-10
+PED-0357;2025-10-29;Fone Sem Fio Pro;Eletrônicos;CLI-045;Salvador;marketplace;1;299,67;concluido;299,67;2025-10
+PED-0317;2025-11-01;Cadeira Confort;Móveis;CLI-011;Rio de Janeiro;aplicativo;5;1236,72;concluido;6183,6;2025-11
+PED-0096;2025-11-01;Notebook Ultra 15;Eletrônicos;CLI-073;Porto Alegre;loja física;3;2720,88;concluido;8162,64;2025-11
+PED-0270;2025-11-01;Mouse Óptico;Acessórios;CLI-077;São Paulo;aplicativo;1;109,42;concluido;109,42;2025-11
+PED-0139;2025-11-02;Mouse Óptico;Acessórios;CLI-019;Belo Horizonte;marketplace;2;112,95;concluido;225,9;2025-11
+PED-0191;2025-11-02;Fone Sem Fio Pro;Eletrônicos;CLI-081;Curitiba;aplicativo;4;355,49;concluido;1421,96;2025-11
+PED-0398;2025-11-02;Monitor 24 Full HD;Eletrônicos;CLI-036;São Paulo;loja física;3;850,36;concluido;2551,08;2025-11
+PED-0013;2025-11-02;Teclado Slim;Acessórios;CLI-049;Brasília;marketplace;4;231,57;concluido;926,28;2025-11
+PED-0306;2025-11-02;Fone Sem Fio Pro;Eletrônicos;CLI-042;Salvador;site;1;316,81;concluido;316,81;2025-11
+PED-0331;2025-11-02;Teclado Slim;Acessórios;CLI-050;Salvador;aplicativo;4;216,74;concluido;866,96;2025-11
+PED-0236;2025-11-02;Luminária LED;Casa Inteligente;CLI-084;Curitiba;site;1;156,78;concluido;156,78;2025-11
+PED-0219;2025-11-06;Teclado Slim;Acessórios;CLI-073;São Paulo;site;5;198,84;concluido;994,2;2025-11
+PED-0008;2025-11-08;Mouse Óptico;Acessórios;CLI-069;Curitiba;aplicativo;1;122,77;concluido;122,77;2025-11
+PED-0016;2025-11-08;Monitor 24 Full HD;Eletrônicos;CLI-048;Belo Horizonte;site;5;999,26;concluido;4996,3;2025-11
+PED-0056;2025-11-09;Notebook Ultra 15;Eletrônicos;CLI-010;Brasília;loja física;4;2777,9;cancelado;11111,6;2025-11
+PED-0204;2025-11-11;Notebook Ultra 15;Eletrônicos;CLI-036;São Paulo;site;3;3126,12;cancelado;9378,36;2025-11
+PED-0394;2025-11-11;Suporte Articulado;Utilidades;CLI-032;Porto Alegre;loja física;1;207,81;concluido;207,81;2025-11
+PED-0077;2025-11-12;Teclado Slim;Acessórios;CLI-069;Brasília;loja física;3;228,5;cancelado;685,5;2025-11
+PED-0120;2025-11-14;Fone Sem Fio Pro;Eletrônicos;CLI-064;Belo Horizonte;aplicativo;4;337,29;concluido;1349,16;2025-11
+PED-0104;2025-11-15;Notebook Ultra 15;Eletrônicos;CLI-081;Brasília;site;3;2736,53;concluido;8209,59;2025-11
+PED-0051;2025-11-16;Cadeira Confort;Móveis;CLI-016;Porto Alegre;marketplace;3;1159,0;concluido;3477,0;2025-11
+PED-0092;2025-11-17;Fone Sem Fio Pro;Eletrônicos;CLI-085;Rio de Janeiro;aplicativo;2;364,38;concluido;728,76;2025-11
+PED-0340;2025-11-20;Cadeira Confort;Móveis;CLI-079;Belo Horizonte;aplicativo;5;1282,55;concluido;6412,75;2025-11
+PED-0007;2025-11-22;Fone Sem Fio Pro;Eletrônicos;CLI-021;Recife;marketplace;4;318,91;cancelado;1275,64;2025-11
+PED-0076;2025-11-22;Fone Sem Fio Pro;Eletrônicos;CLI-059;Belo Horizonte;loja física;3;323,19;cancelado;969,57;2025-11
+PED-0287;2025-11-25;Suporte Articulado;Utilidades;CLI-068;São Paulo;site;5;175,39;cancelado;876,95;2025-11
+PED-0265;2025-11-25;Monitor 24 Full HD;Eletrônicos;CLI-083;Salvador;marketplace;2;901,89;cancelado;1803,78;2025-11
+PED-0177;2025-11-26;Fone Sem Fio Pro;Eletrônicos;CLI-017;Rio de Janeiro;loja física;4;313,26;cancelado;1253,04;2025-11
+PED-0168;2025-11-26;Suporte Articulado;Utilidades;CLI-080;Recife;marketplace;5;198,43;concluido;992,15;2025-11
+PED-0107;2025-11-28;Fone Sem Fio Pro;Eletrônicos;CLI-064;Porto Alegre;marketplace;1;325,42;cancelado;325,42;2025-11
+PED-0146;2025-12-02;Luminária LED;Casa Inteligente;CLI-071;Curitiba;loja física;1;138,63;concluido;138,63;2025-12
+PED-0030;2025-12-05;Suporte Articulado;Utilidades;CLI-020;Curitiba;marketplace;5;180,08;concluido;900,4;2025-12
+PED-0083;2025-12-06;Luminária LED;Casa Inteligente;CLI-061;Recife;loja física;3;160,83;concluido;482,49;2025-12
+PED-0101;2025-12-10;Cadeira Confort;Móveis;CLI-021;Recife;loja física;3;1152,4;concluido;3457,2;2025-12
+PED-0020;2025-12-10;Mouse Óptico;Acessórios;CLI-057;Brasília;site;4;124,0;concluido;496,0;2025-12
+PED-0035;2025-12-10;Mouse Óptico;Acessórios;CLI-059;Recife;site;2;111,14;concluido;222,28;2025-12
+PED-0279;2025-12-10;Mouse Óptico;Acessórios;CLI-062;Curitiba;marketplace;5;126,63;concluido;633,15;2025-12
+PED-0025;2025-12-11;Luminária LED;Casa Inteligente;CLI-083;Rio de Janeiro;site;1;152,41;concluido;152,41;2025-12
+PED-0055;2025-12-11;Cadeira Confort;Móveis;CLI-026;Belo Horizonte;site;2;1061,85;concluido;2123,7;2025-12
+PED-0372;2025-12-12;Monitor 24 Full HD;Eletrônicos;CLI-030;São Paulo;site;5;983,89;concluido;4919,45;2025-12
+PED-0129;2025-12-13;Fone Sem Fio Pro;Eletrônicos;CLI-051;Recife;site;2;299,73;concluido;599,46;2025-12
+PED-0175;2025-12-14;Fone Sem Fio Pro;Eletrônicos;CLI-033;Belo Horizonte;marketplace;5;314,87;concluido;1574,35;2025-12
+PED-0247;2025-12-15;Cadeira Confort;Móveis;CLI-001;Belo Horizonte;loja física;1;1241,24;concluido;1241,24;2025-12
+PED-0014;2025-12-16;Notebook Ultra 15;Eletrônicos;CLI-035;Recife;site;1;3092,5;cancelado;3092,5;2025-12
+PED-0196;2025-12-17;Cadeira Confort;Móveis;CLI-062;Belo Horizonte;aplicativo;2;1191,98;concluido;2383,96;2025-12
+PED-0136;2025-12-18;Mouse Óptico;Acessórios;CLI-083;Recife;site;1;128,09;concluido;128,09;2025-12
+PED-0222;2025-12-19;Luminária LED;Casa Inteligente;CLI-057;Salvador;loja física;1;146,06;concluido;146,06;2025-12
+PED-0320;2025-12-20;Cadeira Confort;Móveis;CLI-045;São Paulo;loja física;5;1147,45;concluido;5737,25;2025-12
+PED-0085;2025-12-20;Cadeira Confort;Móveis;CLI-028;Brasília;marketplace;5;1069,37;concluido;5346,85;2025-12
+PED-0062;2025-12-22;Teclado Slim;Acessórios;CLI-028;Rio de Janeiro;loja física;4;197,76;concluido;791,04;2025-12
+PED-0188;2025-12-23;Teclado Slim;Acessórios;CLI-061;Brasília;site;4;191,83;cancelado;767,32;2025-12
+PED-0293;2025-12-23;Luminária LED;Casa Inteligente;CLI-011;São Paulo;site;2;152,11;concluido;304,22;2025-12
+PED-0097;2025-12-25;Fone Sem Fio Pro;Eletrônicos;CLI-035;Brasília;loja física;3;326,0;concluido;978,0;2025-12
+PED-0351;2025-12-25;Teclado Slim;Acessórios;CLI-055;Rio de Janeiro;site;3;192,54;concluido;577,62;2025-12
+PED-0132;2025-12-25;Fone Sem Fio Pro;Eletrônicos;CLI-053;Rio de Janeiro;aplicativo;4;339,36;concluido;1357,44;2025-12
+PED-0343;2025-12-26;Notebook Ultra 15;Eletrônicos;CLI-032;Belo Horizonte;marketplace;2;3318,07;cancelado;6636,14;2025-12
+PED-0094;2025-12-26;Notebook Ultra 15;Eletrônicos;CLI-010;Curitiba;marketplace;3;2768,24;cancelado;8304,72;2025-12
+PED-0041;2025-12-28;Teclado Slim;Acessórios;CLI-002;Rio de Janeiro;site;5;228,89;concluido;1144,45;2025-12
+PED-0314;2025-12-29;Notebook Ultra 15;Eletrônicos;CLI-038;Rio de Janeiro;loja física;4;3289,55;concluido;13158,2;2025-12
+PED-0381;2025-12-31;Notebook Ultra 15;Eletrônicos;CLI-006;Curitiba;loja física;2;3303,67;concluido;6607,34;2025-12
+PED-0370;2025-12-31;Monitor 24 Full HD;Eletrônicos;CLI-081;Rio de Janeiro;loja física;3;927,76;cancelado;2783,28;2025-12
+PED-0303;2025-12-31;Fone Sem Fio Pro;Eletrônicos;CLI-020;Salvador;marketplace;4;309,92;cancelado;1239,68;2025-12
